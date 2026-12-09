@@ -96,5 +96,3 @@
 
 
 ###
-this is my github readme fill the tech stack ones with mine 
-decorate it more make it classy and minimal you can change the pacman with something much more amazing
