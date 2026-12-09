@@ -1,23 +1,100 @@
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=akshaanxh"><img src="https://www.gitskins.com/api/section/hero?username=akshaanxh&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158035551%3Fu%3D8de5b320986c0cbfd23626c4bff87437bdc14d77%26v%3D4&v=showcase-hero-1" alt="Akshaansh Veer hero visual" /></a>
-</p>
+<h1 align="center">Hello, I'm Akshaansh Veer</h1>
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/chess?username=akshaanxh&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158035551%3Fu%3D8de5b320986c0cbfd23626c4bff87437bdc14d77%26v%3D4&v=showcase-chess-2" alt="Akshaansh Veer chess visual" />
-</p>
+###
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/projects?username=akshaanxh&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158035551%3Fu%3D8de5b320986c0cbfd23626c4bff87437bdc14d77%26v%3D4&v=showcase-projects-3" alt="Akshaansh Veer projects visual" />
-</p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/akshaanxh/akshaanxh/main/assets/a138k1.gif" height="200" alt="intro gif" />
+</div>
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/stats?username=akshaanxh&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158035551%3Fu%3D8de5b320986c0cbfd23626c4bff87437bdc14d77%26v%3D4&v=showcase-stats-4" alt="Akshaansh Veer stats visual" />
-</p>
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/heatmap?username=akshaanxh&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158035551%3Fu%3D8de5b320986c0cbfd23626c4bff87437bdc14d77%26v%3D4&v=showcase-heatmap-5" alt="Akshaansh Veer heatmap visual" />
-</p>
+###
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/social?username=akshaanxh&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158035551%3Fu%3D8de5b320986c0cbfd23626c4bff87437bdc14d77%26v%3D4&v=showcase-social-6" alt="Akshaansh Veer social visual" />
-</p>
+<br clear="both">
+
+<h3 align="center">An endlessly curious mind driven by the thrill of building, breaking, and learning. I thrive on asking “what if?” and chasing it down with focused execution. Whether diving into new domains or refining the basics, I bring energy, consistency, and a deep hunger to grow. I see code not just as a tool, but as a canvas — and every project as a chance to push boundaries, question defaults, and create something meaningful. Always evolving, always exploring — one idea at a time.</h3>
+
+###
+
+
+
+###
+
+<div align="center">
+  <a href="www.linkedin.com/in/11akshaansh" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+  </a>
+  <a href="https://www.instagram.com/akshsmh/" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
+  </a>
+  <a href="workwakshaansh@gmail.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
+  </a>
+</div>
+
+<p align="left"></p>
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akshaanxh/akshaanxh/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akshaanxh/akshaanxh/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/akshaanxh/akshaanxh/output/pacman-contribution-graph.svg">
+</picture>
+
+
+###
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="anaconda logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="flask logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="40" alt="kaggle logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="40" alt="matlab logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" height="40" alt="notion logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
+</div>
+
+###
+
+
+
+###
+this is my github readme fill the tech stack ones with mine 
+decorate it more make it classy and minimal you can change the pacman with something much more amazing
